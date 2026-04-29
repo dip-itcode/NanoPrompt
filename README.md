@@ -53,6 +53,11 @@ You need **2 terminals** — one for Ollama, one for the project.
 ```bash
 OLLAMA_ORIGINS=* ollama serve
 ```
+sometime the ollama will alredy run in backend so to kill that and re-run the ollama execute this:
+
+```bash
+sudo pkill ollama && OLLAMA_ORIGINS=* ollama serve
+```
 
 ### Terminal 2 — Start backend + frontend together
 
